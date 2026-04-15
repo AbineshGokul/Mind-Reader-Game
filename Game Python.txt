@@ -1,0 +1,31 @@
+import time
+def pause():
+input("\nPress Enter to continue...")
+def mind_reader_game():
+print("\n" + "=" * 40)
+print("🧠 WELCOME TO THE MIND READER GAME 🧠")
+print("=" * 40)
+time.sleep(1)
+print("\nThink of any number between 1 and 10.")
+pause()
+print("\nNow multiply your number by 2.")
+pause()
+print("\nNow add 10 to the result.")
+pause()
+print("\nNow divide the result by 2.")
+pause()
+print("\nNow subtract the original number you first thought of.")
+pause()
+print("\n🔮 Reading your mind...")
+time.sleep(2)
+print("\n✨ Your final number is... 5 ✨")
+print("🧠 BOOM! I read your mind!")
+def main():
+while True:
+mind_reader_game()
+again = input("\n🔁 Do you want to play again? (yes/no): ").lower()
+if again != "yes":
+print("\nThanks for playing! 👋")
+break
+if __name__ == "__main__":
+main()
